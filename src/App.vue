@@ -343,7 +343,7 @@
 <script setup>
 import { ref, computed, onMounted } from 'vue'
 
-const API_URL = 'http://127.0.0.1:8000/api'
+const API_URL = 'https://restauranteapp-g6kl.onrender.com/api'
 
 const tabActual = ref('menu')
 const filtroCategoria = ref('Todas')
